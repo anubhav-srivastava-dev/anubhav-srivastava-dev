@@ -1,10 +1,10 @@
-### 👋 Hi there! I'm [Anubhav Srivastava](https://deltadynamo.github.io/)
+### 👋 Hi there! I'm [Anubhav Srivastava](https://www.linkedin.com/in/anubhavsrivastavain)
 
 🚀 **Software Engineer**
 
-A **Software Engineer** with a strong focus on **backend development**. While my expertise lies in building robust and scalable backend systems, I also have hands on experince in **frontend development**, allowing me to contribute across the full stack. I am driven to solve challenging business problems and craft efficient, maintainable solutions that deliver lasting value and measurable impact to the business.
+A **Software Engineer** with a strong focus on **backend development**. My expertise lies in building robust and scalable backend systems. I am driven to tackle challenging business problems and craft efficient, maintainable solutions that deliver lasting value and measurable impact to the business. I also enjoy contributing to open-source projects and build my own in my spare time.
 
-Some of the Skills, I have strong expertise in includes : **Java, Springboot, SQL, MongoDB, Microservices Architecture, AWS**
+Some of the Skills, I have strong expertise in includes : **Java, Springboot, SQL, MongoDB, REST APIs, Microservices Architecture, AWS**
 
 ---
 
