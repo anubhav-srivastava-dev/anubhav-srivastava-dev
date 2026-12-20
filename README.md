@@ -14,7 +14,7 @@ Backend engineer, open-source contributor, and curious learner. I work at the in
 
 <div align="center">
   <a href="https://anubhav-srivastava-dev.github.io/">
-    <img src="https://skillicons.dev/icons?i=java,spring,mysql,mongodb,aws,maven,eclipse,postman,js,ts,nodejs,express,vscode,jest,git,react&perline=8" alt="MySkills" />
+    <img src="https://skillicons.dev/icons?i=java,spring,mysql,mongodb,aws,maven,eclipse,postman,vscode,jest,git,react&perline=6" alt="MySkills" />
   </a>
 </div>
 
